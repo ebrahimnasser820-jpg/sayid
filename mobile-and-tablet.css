@@ -151,7 +151,6 @@ top: 10px;
 }
 
 
-
 @media (min-width:320px) and (max-width:445px) {
     .header {
     background-color: #0a573b;
@@ -167,8 +166,8 @@ nav {
         font-size: 19px;
         position: relative;
         top: 50%;
-        left: 1%;
-        width: 320px;
+        left: 6%;
+        width: 280px;
 }
 
 .nav-display{
@@ -279,7 +278,7 @@ top: 10px;
 }
 .hero-data-location-dot{
         position: relative;
-    left: 9%;
+    left: 12%;
     top: 17px;
 }
 .hero-data-phone{
@@ -318,21 +317,12 @@ top: 10px;
     justify-content: center;
     align-items: center;
     font-style: oblique;
+    font-size: larger;
     color: #fff;
-        font-size: 16px;    
+    font-size: 18px;
+    
 }
 }
-
-@media (min-width:344px) and (max-width:344px) {
-    nav {
-        font-size: 19px;
-        position: relative;
-        top: 50%;
-        left: 1%;
-        width: 340px;
-    }
-}
-
 @media (min-width:445px) and (max-width:636px){
    
 .header {
@@ -627,8 +617,7 @@ top: 10px;
     color: #fff;
     font-size: 18px;
 }   
-}
-
+    }
 
     @media (min-width:698px) and (max-width:969px) {
 
@@ -735,12 +724,7 @@ top: 10px;
     align-items: center;
     color: #06402b;
 }
-.footer-display-2{
-    font-size: 15px;
-}
     }
-              
-
 
     @media (min-width:968px) and (max-width:1160px) {
                .hero-data {
@@ -848,7 +832,6 @@ top: 10px;
 }
     }
 
-
     @media (min-width:1150px) and (max-width:1239px) {
        .hero-data {
     font-size: 20px;
@@ -954,4 +937,3 @@ top: 10px;
     color: #06402b;
 }        
     }
-
