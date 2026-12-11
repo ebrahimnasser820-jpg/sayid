@@ -167,7 +167,7 @@ nav {
         position: relative;
         top: 50%;
         left: 6%;
-        width: 280px;
+        width: 320px;
 }
 
 .nav-display{
@@ -273,7 +273,7 @@ top: 10px;
 }
 .hero-data-watsap{
     position: relative;
-    left: 22%;
+    left: 24%;
     top: 10px;
 }
 .hero-data-location-dot{
@@ -283,7 +283,7 @@ top: 10px;
 }
 .hero-data-phone{
     position: relative;
-    left: 23%;
+    left: 25%;
     top: 27px;}
     .footer-display-i {
     background-color: var(--gold-color);
